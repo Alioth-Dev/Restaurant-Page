@@ -26,3 +26,28 @@
     color: #FFC69D;
     padding: 0 20px;
 }
+
+.footer {
+    display: flex;
+    justify-content: center;
+    padding: 10px 120px;
+    background-color: #CD2C58;
+}
+
+.credits {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    width: 100%;
+}
+
+ .credits>li {
+    font-size: 18px;
+    font-weight: 500;
+    color: #FFC69D;
+ }
+
+ .credits>li>a {
+    text-decoration: none;
+    color: #FFC69D;
+ }
