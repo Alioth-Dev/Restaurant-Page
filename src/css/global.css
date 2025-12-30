@@ -1,0 +1,28 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Outfit", sans-serif;
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #CD2C58;
+}
+
+.navigation-links {
+    display: flex;
+    padding: 15px 18px;
+    list-style: none;
+}
+
+.navigation-links li {
+    font-size: 22px;
+    font-weight: 600;
+    color: #FFC69D;
+    padding: 0 20px;
+}
