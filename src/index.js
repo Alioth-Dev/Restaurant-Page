@@ -10,9 +10,6 @@ import { loadMenu } from "./modules/menu.js"
 import { loadAbout } from "./modules/about.js"
 
 
-
-console.log("Webpack is working")
-
 const home = document.querySelector(".home")
 const menu = document.querySelector(".menu")
 const about = document.querySelector(".about")
@@ -30,4 +27,4 @@ function deleteContent() {
     content.innerHTML = ""
 }
 
-// loadHome()
+loadHome()

@@ -1,0 +1,29 @@
+.about-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #FFC69D;
+    min-height: 80vh;
+    padding: 20px 80px;
+    border: 1px solid;
+}
+
+.about-title > h2 {
+    color: #CD2C58;
+    font-size: 36px;  
+}
+
+.about-content {
+    margin: 20px 0px;
+    padding: 20px 20px;
+    background-color: #FFE6D4;
+    border-radius: 10px;
+    box-shadow: 4px 3px 12px -5px rgba(0,0,0,0.73);
+-webkit-box-shadow: 4px 3px 12px -5px rgba(0,0,0,0.73);
+-moz-box-shadow: 4px 3px 12px -5px rgba(0,0,0,0.73);
+}
+
+.about-content > ul {
+    margin-left: 14px;
+}
