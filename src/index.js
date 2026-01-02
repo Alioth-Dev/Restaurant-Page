@@ -30,4 +30,4 @@ function deleteContent() {
     content.innerHTML = ""
 }
 
-loadHome()
+// loadHome()
